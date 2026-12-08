@@ -1,7 +1,21 @@
 # GamePulse
 
-Informe de Power BI para analizar la actividad de jugadores y el rendimiento de un videojuego.
+Proyecto de portafolio en Power BI sobre una empresa ficticia de videojuegos. El informe utiliza medidas DAX para analizar actividad de jugadores, retención por cohortes, ingresos, estabilidad técnica e incidencias de soporte.
 
-Incluye siete páginas: Resumen, Marketing, Producto, Finanzas, Tecnología, Live Ops y Soporte. Permite consultar métricas como jugadores activos, sesiones, retención por cohortes, ingresos, conversión, latencia y tiempos de resolución de tickets.
+Incluye siete páginas: Resumen, Marketing, Producto, Finanzas, Tecnología, Live Ops y Soporte.
 
-El informe utiliza Power BI y medidas DAX.
+Descarga [GamePulse.pbix](GamePulse.pbix) y ábrelo con Power BI Desktop para explorar el informe.
+
+## Capturas
+
+### Resumen
+
+![Resumen de actividad, ingresos, estabilidad e incidencias](capturas/resumen.png)
+
+### Marketing
+
+![Jugadores activos, crecimiento y retención por cohortes](capturas/marketing.png)
+
+### Producto
+
+![Sesiones por plataforma, región y modo de juego](capturas/producto.png)
